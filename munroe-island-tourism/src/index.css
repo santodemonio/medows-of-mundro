@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-calligraphy: "Dancing Script", "Brush Script MT", cursive;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #dce7de;
+    color: #11241e;
+    scroll-behavior: smooth;
+  }
+
+  .font-calligraphy {
+    font-family: var(--font-calligraphy);
+    font-weight: 700;
+    letter-spacing: 0.005em;
+  }
+
+  .font-editorial {
+    font-family: var(--font-sans);
+    letter-spacing: -0.02em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
