@@ -1,6 +1,0 @@
-{
-  "name": "Munroe Island Tourism",
-  "description": "Interactive digital tourism brochure for Munroe Island, Kollam, Kerala — explore backwater canoe tours, mangrove forests, village life, photo gallery, and WhatsApp booking.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
